@@ -1,0 +1,32 @@
+aid: evstationdata-com
+name: EVStationData
+description: 'EVStationData is a company surfaced via the API Evangelist harvest backlog (source: new-submission)
+  and added to the network as a stub for full-pipeline profiling.'
+url: https://artifacts.apis.io/evstationdata-com/apis.yml
+x-type: company
+x-source: harvest:new-submission
+x-tier: stub
+x-tier-reason: harvest
+specificationVersion: '0.20'
+created: '2026-12-24'
+modified: '2026-12-24'
+tags:
+- Company
+apis: []
+maintainers:
+- FN: Kin Lane
+  email: kin@apievangelist.com
+- FN: APIs.json
+  email: info@apis.io
+common:
+- type: Website
+  url: https://evstationdata.com
+- type: Documentation
+  url: https://evstationdata.com/docs
+x-submission-notes: 'OWNER SUBMISSION. EVStationData is a read-only REST API for public EV charging stations
+  in Europe, North America and beyond: location, operator, plugs and power, with prices and live availability
+  where reported, in one JSON format. OpenAPI 3.1: https://evstationdata.com/openapi.json llms.txt: https://evstationdata.com/llms.txt
+  Examples (MIT): https://github.com/evstationdata/ev-charging-api-examples Auth is an API key sent as
+  a Bearer token. The free plan has 500 requests a month, commercial use included, no card'
+x-submission-probe: 2026-12-24 root 200, invented path 404; docs-given 200 html 29055; https://evstationdata.com/openapi.json
+  200 openapi ops~6; /openapi.json 200 openapi ops~6; /llms.txt 200 text/plain 3947
